@@ -1,0 +1,18 @@
+:root {
+  --principal: #FFD5EB;
+  --white-color: #fff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+body {
+  font-family: Inter, sans-serif;
+  color: var(--white-color);
+  background-color: var(--principal);
+}
